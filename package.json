@@ -1,0 +1,8 @@
+{
+  "name": "infrathor",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
